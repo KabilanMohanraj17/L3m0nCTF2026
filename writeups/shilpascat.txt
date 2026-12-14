@@ -1,0 +1,36 @@
+## Challenge Navigation Guide
+
+The user must navigate through the **Bluesky platform** by following the clues provided in the challenge description.
+
+### Step 1: Navigate to the Bluesky Profile
+- Open the Bluesky platform.
+- Search for and navigate to the profile **@Shilpahere**.
+
+### Step 2: Identify the Target Profile
+- Open the **Following** list of @Shilpahere.
+- Locate and navigate to the profile **@gangaluvsbruno**.
+
+### Step 3: Find the Instagram Link
+- On the profile of @gangaluvsbruno, look for the banner containing a link to Instagram.
+- Follow the link to access the Instagram account **@ganga_luvs_bruno02**.
+
+### Step 4: Explore Instagram Posts
+- Browse the posts available on the Instagram account.
+- Identify the post containing an image of a specific location.
+- The geographical coordinates (latitude and longitude) of the location shown in the image are required to proceed to the next stage.
+
+### Step 5: Interact with the Telegram Bot
+- Open Telegram and search for the bot **CatFlagsbot**.
+- Start a conversation with the bot.
+- The bot will prompt the user to enter the latitude and longitude corresponding to the location featured in the Instagram post.
+- Submit the correct coordinates to receive the next clue.
+
+### Step 6: Retrieve the Final Flag
+- Upon successful submission of the coordinates, the bot provides a YouTube link.
+- Open the provided video to locate and retrieve the final flag.
+
+**YouTube Link:** https://youtu.be/ZKcN9mXCPP0
+
+### Challenge Flow Summary
+
+Bluesky → @Shilpahere → Following → @gangaluvsbruno → Instagram Banner → @ganga_luvs_bruno02 → Instagram Location Image → Latitude & Longitude → Telegram Bot (CatFlagbot) → YouTube Link → Final Flag

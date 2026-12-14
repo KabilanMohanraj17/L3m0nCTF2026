@@ -1,0 +1,43 @@
+# OPEN THE EYEEEE!!
+
+**Category:** Cryptography / Steganography
+
+**Hint:** Three steps forward, one letter at a time; let the cycle repeat. The other one cooks with citric acid.
+
+## Write-up
+
+### Step 1: Extract the hidden message
+
+At first glance, the secret looks like a harmless sequence of emojis. However, it contains invisible Unicode characters hidden between them.
+
+The encoding uses:
+- `U+200B` (Zero Width Space) = `0`
+- `U+200C` (Zero Width Non-Joiner) = `1`
+
+Extract these invisible characters and convert the resulting binary stream into 5-bit groups. Map each group to a letter using `A = 0`, `B = 1`, ..., `Z = 25`.
+
+This reveals the first ciphertext:
+
+```text
+PLHNPNIROIDFJJFDQMFOMDFKOCKGQLFPQOJLPLHNMQBKMKFPLPDJQLFPQBJIKDGFMEBGMJFQLODKQNFRNPCOPPHJPLIPRLGSOFKHQFFJQDJKKGGCPJIFRGGDOGKCQJFFQHJGPEHIPKIERCGHOIKEQHFDMKFP
+```
+
+### Step 2: Apply the repeating shift
+
+The hint points to a repeating shift pattern of three steps. Apply the corresponding shift cycle to each letter, repeating the cycle throughout the ciphertext.
+
+This produces:
+
+```text
+OJEMNKHPLHBCIHCCOJEMJCDHNAHFOIENNNHIOJEMKNAIJJDMKNAIOIENNAHFJBDEKBAEJIDNKMAJOKEPKOALONEINIHNOKEPNDHGOCEHNCHHJEDBNGHDOFEANEHBOGEDNGHDOCEHNHHCOBEENGHDOEEBJJDM
+```
+
+### Step 3: Decode with CyberChef
+
+The final hint points toward citric acid. Use CyberChef's **Citrix CTX1 Decode** operation on the second ciphertext.
+
+The decoded flag is:
+
+```text
+L3m0n{B854D44E8A094FDC52910FB312045672}
+```
